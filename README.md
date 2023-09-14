@@ -1,4 +1,4 @@
-# slc -- StrongLoop Controller
+# slc -- StrongLoop Controller.
 
 `slc` is the command shell for the StrongLoop Process Manager, strong-pm, and
 the LoopBack framework.
